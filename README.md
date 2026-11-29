@@ -1,105 +1,83 @@
-# hi, i'm DirtyData
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&center=true&vCenter=true&width=760&lines=AI+Systems+%26+Developer+Tooling;Frontier+AI+%26+Unconventional+Workflows;Building+Practical+Tools+for+Human+%2B+AI+Engineering)
+# DirtyData | AI Systems & Developer Tooling
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AcidicSoil&style=for-the-badge&color=blueviolet)
 
-I build AI systems and developer tooling around frontier models, agent workflows, emerging protocols, and unconventional ways of combining cloud AI capabilities into useful engineering systems.
+I develop AI systems and developer tools, with a focus on agent orchestration, model integration, browser automation, and developer infrastructure. My current work centers on making AI-assisted engineering more observable, reproducible, and accountable.
 
-Over the past two years, that work has grown from individual experiments into a broad portfolio of CLIs, MCP servers, agent workflows, prompt and evaluation systems, repository tooling, browser automation, and developer infrastructure. I logged **11,000+ GitHub contributions in the last year alone**, across both public and private work.
+My background in AI development began with browser-based experimentation with frontier models, before I adopted dedicated coding agents. My work is AI-assisted, and I continue to explore how models, APIs, and tools can be combined to support engineering workflows beyond their original intended use.
 
-**All of this work has been AI-assisted, and the development itself has been driven through cloud-based frontier AI platforms.** The distinction is how I use them. Much of the portfolio — including the majority of that contribution volume — predates my use of modern AI-agent coding harnesses. Instead of treating frontier models as a packaged coding product, I used them as a flexible problem-solving and engineering medium: combining prompts, APIs, tools, browser workflows, automation, emerging protocols, and different model capabilities in ways that were often outside the mainstream product path.
+## Selected projects
 
-A recurring theme has been asking a different question from the market: not just *what does this product already let me do?*, but *what can these capabilities become when they are composed differently?* A lot of the work came from exploring those non-conventional paths, bridging capabilities that were not originally designed to work together, and turning the useful results into repeatable developer systems.
+The following projects represent my current areas of development and research. Most are private repositories under active development. Public repositories are linked separately below.
 
-## what i build
+### AI workspaces and research
 
-- agentic developer workflows, orchestration, and tool-using systems
-- MCP servers, plugins, capability layers, and harness integrations
-- tooling that connects frontier models, APIs, runtimes, and developer environments
-- prompt engineering, evaluation, benchmarking, and DSPy-based systems
-- repository intelligence, code-review, planning, and automation tools
-- browser automation and agent-facing web workflows
-- CLIs, TUIs, dashboards, registries, and other developer productivity tools
+- **abpt:** An offline-first AI workspace for conversation history, project data, and agent workflows.
+- **personal-ai-bookmarks:** A research workspace for evaluating saved resources and reviewing new ideas before adoption.
+- **chat-exporter-extension:** A local-first browser extension for capturing and exporting AI conversations.
+- **venice-ai:** A self-hosted application for chat and image generation using local inference.
+- **dataset-dashboard:** A local-first workspace for analyzing AI conversation datasets, investigating session evidence, and comparing activity and model usage across projects.
+- **bad-ai:** Browser-based conversation follow-up automation powered by local models.
 
-## selected public work
+### Agent systems, models, and prompt engineering
 
-- **[DSPyTeach](https://github.com/AcidicSoil/DSPyTeach)** — a Python CLI for file analysis, prompt-library audits, teaching briefs, refactor workflows, and agent handoffs using DSPy and multiple model backends
-- **[Registry Atlas](https://github.com/AcidicSoil/Registry-Atlas)** — a search-first interactive explorer for discovering shadcn/ui community registry items, browsing registry sources, and comparing component coverage
-- **[gh-repo-manager](https://github.com/AcidicSoil/gh-repo-manager)** — a Bubble Tea v2 TUI for managing GitHub repositories as a standalone binary or GitHub CLI extension
-- **[RelayForge](https://github.com/AcidicSoil/relayforge)** — a declarative registry and pipeline tool that resolves and validates repository workflows, compiles native agent definitions, and records artifacts and provenance
-- **[lms-llmsTxt](https://github.com/AcidicSoil/lms-llmsTxt)** — a CLI and MCP toolkit for generating `llms.txt`-style repository documentation with DSPy and LM Studio-compatible workflows
+- **personal-ai-org:** A framework for agent coordination, task dependencies, work tracking, and human approval.
+- **shared-ai-providers:** A shared library for model-provider integrations and agent runtimes.
+- **PromptSnippets:** A maintained adaptation of the original PromptSnippets project that supports reusable prompts, variables, and agent skills.
+- **DSPyTeach:** A Python CLI for DSPy-powered file analysis, prompt audits, and agent handoffs.
+- **relayforge:** A declarative workflow system for repository operations and agent definition compilation.
+- **system-one-workbench:** An interactive workbench for designing TypeSafe System One integrations.
+- **jev-local-bridge:** A bridge between compatible Jev applications and local decision models.
 
-## published packages
+### Browser automation and developer infrastructure
 
-| Package                                          | Current release                                                                       | Description                                                                                                                |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [dspyteach](https://pypi.org/project/dspyteach/) | ![PyPI version](https://img.shields.io/pypi/v/dspyteach?style=flat-square&label=PyPI) | Python CLI for DSPy-powered file analysis, prompt-library audits, teaching briefs, refactor workflows, and agent handoffs. |
+- **pinchtab-profile-manager:** A Go-based command-line and terminal interface for managing browser profiles.
+- **pinchtab-control-center:** A Rust-based browser management application under development.
+- **ppm-flow-atlas:** A read-only visualization of browser management workflows.
+- **stackforge:** A tool for reusable project starters and configuration management.
+- **dirty-data:** Terminal-based tools for repository setup and engineering quality checks.
+- **cursor-session:** A utility for saving and restoring Cursor IDE sessions in WSL.
+- **gh-repo-manager:** A terminal interface for managing GitHub repositories.
+- **repogrep:** A self-hosted repository assistant that grounds its responses in pinned Git snapshots.
+- **query-optimizer:** A structured query optimization engine for search workflows.
+- **exprgen:** A tool for generating validated shell, search, Git, and jq expressions.
 
-## beyond the public repos
+### UI research and component architecture
 
-A large part of my recent work lives in private repositories and active prototypes. That includes:
+- **component-decision-advisor-prototype:** A prototype for source inspection and UI component proposals subject to human approval.
+- **shared-app-shell-standard:** A library of reusable workbench layouts and application UI components.
+- **ui-pattern-laboratory:** An interactive environment for evaluating UI component patterns against reproducible evidence.
 
-- AI developer workbenches and control-plane tooling
-- prompt infrastructure, evaluation, and benchmarking systems
-- agent supervision, memory, and workflow orchestration
-- code-review, session-analysis, and repository-intelligence tools
-- browser automation and authenticated agent workflows
-- plugin, skill, MCP, and capability-management systems
-- project dashboards, registries, and internal developer operations tooling
+### Public repositories
 
-The common thread is practical AI infrastructure: using frontier AI capabilities in ways that expose more of what is possible than the default product experience, then shaping those discoveries into systems that are useful, inspectable, and reusable.
+- [Registry Atlas](https://github.com/AcidicSoil/Registry-Atlas): A searchable catalog for comparing components across shadcn/ui community registries.
+- [Human Review](https://github.com/AcidicSoil/human-review): A maintained fork of Peter Yang's visual feedback tool for AI agents.
+- [anti-slop](https://github.com/AcidicSoil/anti-slop): An extended fork of the Oxlint ruleset with project-specific quality checks.
+- [Spider Crawler](https://github.com/AcidicSoil/spider-crawler-extension): A fork of a browser extension for interactive link discovery and collection.
 
-## how i work
+## Engineering approach
 
-I tend to favor:
+I prioritize working, end-to-end implementations before introducing additional complexity. I favor established SDKs, clear architectural boundaries, explicit human approval, and verification through reproducible tests.
 
-- questioning mainstream AI product assumptions and exploring alternative compositions of the underlying capabilities
-- using frontier models as an active engineering and problem-solving medium, not just a coding autocomplete layer
-- combining existing tools in non-obvious ways before assuming a new platform or abstraction is necessary
-- explicit tools, protocols, and observable workflows over opaque automation
-- small end-to-end systems that work before adding architectural complexity
-- mature SDKs and libraries before custom infrastructure
-- testable agent behavior with clear boundaries, verification, and recovery paths
-- developer interfaces that reduce friction instead of adding another layer of ceremony
+I primarily work with TypeScript, React, Go, Rust, and Python. My development environment and integrations include the Model Context Protocol (MCP), model APIs, local inference, browser automation, Git, and Linux/WSL.
 
-## technologies i spend time with
+## Published packages
 
-**Languages & application work** — Python, TypeScript/JavaScript, Go, React
+| Package | Current release | Description |
+| --- | --- | --- |
+| [dspyteach](https://pypi.org/project/dspyteach/) | [![PyPI version](https://img.shields.io/pypi/v/dspyteach?style=flat-square&label=PyPI)](https://pypi.org/project/dspyteach/) | Python CLI for DSPy-powered file analysis, prompt audits, teaching briefs, and agent handoffs. |
 
-**AI & agents** — frontier models, DSPy, LangChain/LangGraph, RAG, structured prompting, evaluation, tool use, agent orchestration
+## AI usage
 
-**AI infrastructure** — cloud AI platforms and APIs, OpenAI-compatible APIs, MCP, plugins, skills, model and prompt tooling, runtime integrations
-
-**Developer systems** — Git/GitHub, Linux/WSL, browser automation, CLI/TUI tooling, APIs, workflow automation
-
----
-
-## 📊 AI Usage
-
-![Tokscale Stats](https://tokscale.ai/api/embed/AcidicSoil/svg?sort=tokens&compact=1)
-
-**GitHub embed snippet**
-
-```md
 [![Tokscale Stats](https://tokscale.ai/api/embed/AcidicSoil/svg?sort=tokens&compact=1)](https://tokscale.ai/u/AcidicSoil)
-```
 
----
-
-## 📈 Contribution Graph
+## GitHub contributions
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AcidicSoil&theme=tokyo-night&hide_border=true&area=true)
 
----
-
-## 🐍 Contribution Snake
-
 ![Snake animation](https://raw.githubusercontent.com/AcidicSoil/AcidicSoil/output/github-contribution-grid-snake-dark.svg)
 
----
-
-## elsewhere
+## Elsewhere
 
 - LM Studio: [https://lmstudio.ai/dirty-data](https://lmstudio.ai/dirty-data)
 - X: <https://x.com/d1rt7d4t4>
